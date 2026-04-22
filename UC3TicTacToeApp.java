@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 
-public class TicTacToe {
+public class UC3TicTacToeApp {
 
         public static void main(String[] args) {
         int slot = getUserSlot();
